@@ -17,3 +17,8 @@ arecord -l
 
 arecord -D plughw:1,0 test.wav
 
+
+**linksssssssssssssssssssssssssssss:**
+
+https://code.google.com/p/python-weather-api/
+
