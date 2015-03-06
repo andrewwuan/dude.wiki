@@ -1,4 +1,4 @@
-audio jack sound:
+**audio jack sound:**
 
 sudo modprobe snd_bcm2835
 
