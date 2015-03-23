@@ -17,6 +17,10 @@ arecord -l
 
 arecord -D plughw:1,0 test.wav
 
+**rec config**
+in ~/.bashrc:
+export AUDIODEVICE=hw1,0
+export AUDIODRIVER=alsa
 
 **linksssssssssssssssssssssssssssss:**
 
